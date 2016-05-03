@@ -66,7 +66,7 @@ The system uses a Raspberry Pi v3.0 and two Arduinos configured to transmit and 
   
 
 **How to Start?**
-Copy the repository of the project from github:  
+Clone the repository of the project from github:  
 [https://github.com/echavezNS/portal-ns.git](https://github.com/echavezNS/portal-ns.git)
 
 Install the dependencies of the project using:
