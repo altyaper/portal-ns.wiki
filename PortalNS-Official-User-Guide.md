@@ -45,9 +45,9 @@ The system uses two 1080p. Cameras for a realistic video transmission.
   
 The system uses a Raspberry Pi v3.0 and two Arduinos configured to transmit and receive the on/off signal for starting the communication using a custom gun-like interface.
   
-### Starting Guide for Portal NS 
+## Starting Guide for Portal NS 
   
-## Developer Guide
+### Developer Guide
 
 **Note: Portal-NS runs the application on your localhost, it is needed to configure your public ip address or use an application as “Ngrok” to connect Portal-NS with another machine.**
 
